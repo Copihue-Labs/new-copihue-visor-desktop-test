@@ -1,0 +1,15 @@
+{
+  "name": "new-copihue-visor-desktop-test",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared Web (Firebase) + Desktop (Tauri v2) prototype of Copihue Labs Visor Censo 2024",
+  "scripts": {
+    "web": "python3 -m http.server 8080 --directory web",
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0"
+  }
+}

@@ -1,0 +1,18 @@
+[package]
+name = "copihue-visor-desktop"
+version = "0.1.0"
+description = "Copihue Labs Visor Censo 2024 (Desktop Test)"
+authors = ["Copihue Labs"]
+edition = "2021"
+
+[lib]
+name = "copihue_visor_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copihue Labs — Visor Censo 2024</title>
+
+    <!-- Self-contained pinned vendor dependencies (shared by Web and Desktop) -->
+    <script src="vendor/deck.gl.min.js"></script>
+    <script src="vendor/maplibre-gl.js"></script>
+    <link href="vendor/maplibre-gl.css" rel="stylesheet" />
+    <script src="vendor/simple-statistics.min.js"></script>
+    <script src="vendor/chroma.min.js"></script>
+    <link rel="stylesheet" href="vendor/nouislider.min.css" />
+    <script src="vendor/nouislider.min.js"></script>
+
+    <link rel="stylesheet" href="visor.css">
+</head>
+<body>
+    <div id="sidebar">
+        <div class="sidebar-header">
+            <div class="header-row">
+                <h2>Copihue Labs</h2>
+                <span id="runtime-badge" class="runtime-badge">Web</span>
+            </div>
+            <div class="subtitle">Visor territorial — Censo 2024 (O'Higgins Demo)</div>
+        </div>
+
+        <div class="sidebar-content"></div>
+
+        <div class="stats" id="stats-panel">
+            <strong style="color: #1d3557;">RESUMEN DE SELECCIÓN:</strong>
+            <div id="selected-info" style="margin-top: 8px; line-height: 1.5; color: #444;">Cargando datos...</div>
+            <div id="jenks-status" class="jenks-note"></div>
+        </div>
+
+        <div style="padding: 10px 20px; font-size: 0.65rem; color: #aaa; background: #fff; border-top: 1px solid #eee;">
+            Copihue Labs | Data: INE Chile 2024
+        </div>
+    </div>
+
+    <button id="sidebar-toggle" onclick="toggleSidebar()" title="Contraer/Expandir Sidebar">❮</button>
+
+    <div id="map-container">
+        <div class="legend" id="legend">
+            <strong id="legend-title">Cargando...</strong>
+            <div class="legend-scale" id="legend-scale"></div>
+            <div id="legend-note" class="jenks-note">Natural Breaks (Jenks)</div>
+        </div>
+    </div>
+
+    <script src="platform.js"></script>
+    <script src="visor.js"></script>
+</body>
+</html>
